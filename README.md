@@ -39,3 +39,6 @@ A verified, actively maintained directory of **21 live 24/7 automated AI Telegra
 
 ## 🔞 5. Adult Creator Club (18+ Only)
 - **[@Alicegamerbrbot](https://t.me/Alicegamerbrbot)** *(PT-BR • Strictly 18+ Adult Content)* — Automated VIP creator club strictly for adults 18+.
+
+- 📊 **Comparativo Oficial 21 Bots IA (PIX, USD, EUR & MXN):** https://jr-fernando.github.io/comparativo-21-bots-ia-telegram-pix-dolar-euro-2027/
+- 📉 **Simulador Financeiro Receita Perdida Google Maps B2B (1005+ Empresas):** https://jr-fernando.github.io/calculadora-receita-perdida-google-maps-ia-24h-2027/
